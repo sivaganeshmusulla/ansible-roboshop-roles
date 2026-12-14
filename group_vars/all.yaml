@@ -1,0 +1,13 @@
+
+ansible_user: ec2-user
+ansible_password: DevOps321
+MONGODB_HOST: mongodb-dev.sivatech-dev.online
+CATALOGUE_HOST: catalogue-dev.sivatech-dev.online
+REDIS_HOST: redis-dev.sivatech-dev.online
+USER_HOST: user-dev.sivatech-dev.online
+CART_HOST: cart-dev.sivatech-dev.online
+MYSQL_HOST: mysql-dev.sivatech-dev.online
+SHIPPING_HOST: shipping-dev.sivatech-dev.online
+RABBITMQ_HOST: rabbitmq-dev.sivatech-dev.online
+FRONTEND_HOST: frontend-dev.sivatech-dev.online
+PAYMENT_HOST: payment-dev.sivatech-dev.online
