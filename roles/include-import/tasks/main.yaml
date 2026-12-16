@@ -1,0 +1,5 @@
+- name: inclued vs import
+  hosts: localhost
+  connection: local
+  roles:
+    - include-import
