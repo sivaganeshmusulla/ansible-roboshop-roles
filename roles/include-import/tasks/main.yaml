@@ -1,5 +1,5 @@
-- name: inclued vs import
-  hosts: localhost
-  connection: local
-  roles:
-    - include-import
+- name: call common role
+  ansible.builtin.import_role:
+    name: common
+    tasks_from: include-vs-import.yaml
+
