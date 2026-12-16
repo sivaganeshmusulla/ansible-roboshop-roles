@@ -4,5 +4,5 @@ regions:
 hostnames:
 - private-ip-address
 filters:
-  instances-state-name: stopped
+  instances-state-name: running
   tag:Name: cart-dev
