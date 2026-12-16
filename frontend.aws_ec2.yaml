@@ -1,5 +1,8 @@
 plugin: amazon.aws.aws_ec2
-regins:
+regions:
 - us-east-1
 hostnames:
 - private-ip-address
+filters:
+  instances-state-name: running
+  tag:Name: ansible
