@@ -5,4 +5,4 @@ hostnames:
 - private-ip-address
 filters:
   instances-state-name: running
-  tag:Name: ansible
+  tag:Name: frontend
